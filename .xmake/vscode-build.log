@@ -1,0 +1,15 @@
+[ 13%]: compiling.debug src\rm_modbus.cpp
+[ 13%]: compiling.debug src\rm_modbus_frame.cpp
+[ 13%]: compiling.debug src\rm_modbus_rtu.cpp
+[ 13%]: compiling.debug examples\main.cpp
+src\rm_modbus_frame.cpp(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\Code\Wheel\rm_modbus\inc\rm_modbus_frame.h(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\Code\Wheel\rm_modbus\inc\rm_modbus.h(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\Code\Wheel\rm_modbus\inc\rm_modbus.h(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+src\rm_modbus.cpp(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\Code\Wheel\rm_modbus\inc\rm_modbus.h(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\Code\Wheel\rm_modbus\src\rm_modbus.cpp(69) : warning C4715: “rm::Modbus::modeTurn”: 不是所有的控件路径都返回值
+[ 67%]: linking.debug rm_modbus.exe
+create ok!
+compile_commands.json updated!
+[100%]: build ok, spent 0.797s

@@ -1,0 +1,139 @@
+{
+    msvc_arch_x64_plat_windows = {
+        plat = "windows",
+        arch = "x64",
+        vs_sdkver = "10.0.26100.0",
+        vs_toolset = "14.44.35207",
+        __global = true,
+        __checked = "2022",
+        vs = "2022",
+        vcarchs = {
+            "arm",
+            "arm64",
+            "arm64ec",
+            "x64",
+            "x86"
+        },
+        vcvars = {
+            WindowsSdkDir = [[C:\Program Files (x86)\Windows Kits\10\]],
+            WindowsSDKVersion = "10.0.26100.0",
+            VSCMD_ARG_TGT_ARCH = "x64",
+            VCInstallDir = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\]],
+            WindowsLibPath = [[C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0]],
+            PATH = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCPackages;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\;C:\WINDOWS\system32;C:\ST\STM32CubeCLT;C:\ST\STM32CubeCLT\CMake\bin;C:\ST\STM32CubeCLT\Ninja\bin;C:\ST\STM32CubeCLT\GNU-tools-for-STM32\bin;C:\ST\STM32CubeCLT\STLink-gdb-server\bin;C:\ST\STM32CubeCLT\STM32CubeProgrammer\bin;D:\APP\LLVM for Renesas RL78 10.0.0.202312\bin;D:\APP\Python312\Scripts\;D:\APP\Python312\;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;D:\scoop\apps\graphviz\current\bin;C:\ST\STM32CubeCLT;C:\ST\STM32CubeCLT\STM32CubeProgrammer\bin;C:\ST\STM32CubeCLT\STLink-gdb-server\bin;C:\ST\STM32CubeCLT\GNU-tools-for-STM32\bin;C:\Program Files (x86)\STMicroelectronics\stlink_server;C:\Program Files (x86)\STMicroelectronics\STM32 ST-LINK Utility\ST-LINK Utility;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;D:\APP\Git\cmd;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;D:\APP\nodejs\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\dotnet\;D:\scoop\apps\mingw\current\bin;D:\scoop\apps\llvm\current\bin;D:\scoop\apps\gcc-arm-none-eabi\current\bin;C:\Users\Foxof\.cargo\bin;D:\scoop\apps\openjdk22\current\bin;C:\Users\Foxof\AppData\Local\pnpm;D:\scoop\shims;C:\Users\Foxof\AppData\Local\Microsoft\WindowsApps;D:\APP\Microsoft VS Code\bin;C:\Users\Foxof\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\Foxof\.dotnet\tools;C:\Users\Foxof\AppData\Local\Microsoft\WindowsApps;C:\Users\Foxof\AppData\Roaming\npm;;;;;;;;D:\APP\Project Graph;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Linux\bin\ConnectionManagerExe]],
+            VSInstallDir = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\]],
+            WindowsSdkBinPath = [[C:\Program Files (x86)\Windows Kits\10\bin\]],
+            VisualStudioVersion = "17.0",
+            LIB = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64]],
+            LIBPATH = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319]],
+            VCIDEInstallDir = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\]],
+            VSCMD_ARG_app_plat = "Desktop",
+            WindowsSdkVerBinPath = [[C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\]],
+            VCToolsVersion = "14.44.35207",
+            VSCMD_VER = "17.14.20",
+            VCToolsRedistDir = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Redist\MSVC\14.44.35112\]],
+            UniversalCRTSdkDir = [[C:\Program Files (x86)\Windows Kits\10\]],
+            ExtensionSdkDir = [[C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs]],
+            UCRTVersion = "10.0.26100.0",
+            INCLUDE = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um]],
+            DevEnvdir = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\]],
+            VSCMD_ARG_HOST_ARCH = "x64",
+            VS170COMNTOOLS = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\]],
+            VCToolsInstallDir = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\]]
+        }
+    },
+    yasm_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    },
+    rust_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    },
+    zig_arch_x64_plat_windows = {
+        plat = "windows",
+        arch = "x64",
+        __global = true
+    },
+    tool_target_rm_modbus_windows_x64_cxx = {
+        program = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\cl.exe]],
+        toolchain_info = {
+            plat = "windows",
+            name = "msvc",
+            arch = "x64",
+            cachekey = "msvc_arch_x64_plat_windows"
+        },
+        toolname = "cl"
+    },
+    nim_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = false,
+        arch = "x64",
+        __global = true
+    },
+    fpc_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    },
+    tool_target_rm_modbus_windows_x64_ld = {
+        program = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe]],
+        toolchain_info = {
+            plat = "windows",
+            name = "msvc",
+            arch = "x64",
+            cachekey = "msvc_arch_x64_plat_windows"
+        },
+        toolname = "link"
+    },
+    go_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    },
+    clang_arch_x64_plat_windows = {
+        plat = "windows",
+        arch = "x64",
+        __global = true
+    },
+    tool_target_rm_modbus_windows_x64_cc = {
+        program = [[C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\cl.exe]],
+        toolchain_info = {
+            plat = "windows",
+            name = "msvc",
+            arch = "x64",
+            cachekey = "msvc_arch_x64_plat_windows"
+        },
+        toolname = "cl"
+    },
+    nasm_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    },
+    cuda_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    },
+    gfortran_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    },
+    swift_arch_x64_plat_windows = {
+        plat = "windows",
+        __checked = true,
+        arch = "x64",
+        __global = true
+    }
+}

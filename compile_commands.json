@@ -1,0 +1,21 @@
+[
+{
+  "directory": "D:\\Code\\Wheel\\rm_modbus",
+  "arguments": ["C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe", "/c", "/nologo", "/MDd", "/Zi", "/FS", "/Fdbuild\\windows\\x64\\debug\\compile.rm_modbus.pdb", "/Od", "/std:c++23preview", "/Iinc", "/EHsc", "/Fobuild\\.objs\\rm_modbus\\windows\\x64\\debug\\src\\rm_modbus.cpp.obj", "src\\rm_modbus.cpp"],
+  "file": "src\\rm_modbus.cpp"
+},
+{
+  "directory": "D:\\Code\\Wheel\\rm_modbus",
+  "arguments": ["C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe", "/c", "/nologo", "/MDd", "/Zi", "/FS", "/Fdbuild\\windows\\x64\\debug\\compile.rm_modbus.pdb", "/Od", "/std:c++23preview", "/Iinc", "/EHsc", "/Fobuild\\.objs\\rm_modbus\\windows\\x64\\debug\\src\\rm_modbus_frame.cpp.obj", "src\\rm_modbus_frame.cpp"],
+  "file": "src\\rm_modbus_frame.cpp"
+},
+{
+  "directory": "D:\\Code\\Wheel\\rm_modbus",
+  "arguments": ["C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe", "/c", "/nologo", "/MDd", "/Zi", "/FS", "/Fdbuild\\windows\\x64\\debug\\compile.rm_modbus.pdb", "/Od", "/std:c++23preview", "/Iinc", "/EHsc", "/Fobuild\\.objs\\rm_modbus\\windows\\x64\\debug\\src\\rm_modbus_rtu.cpp.obj", "src\\rm_modbus_rtu.cpp"],
+  "file": "src\\rm_modbus_rtu.cpp"
+},
+{
+  "directory": "D:\\Code\\Wheel\\rm_modbus",
+  "arguments": ["C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe", "/c", "/nologo", "/MDd", "/Zi", "/FS", "/Fdbuild\\windows\\x64\\debug\\compile.rm_modbus.pdb", "/Od", "/std:c++23preview", "/Iinc", "/EHsc", "/Fobuild\\.objs\\rm_modbus\\windows\\x64\\debug\\examples\\main.cpp.obj", "examples\\main.cpp"],
+  "file": "examples\\main.cpp"
+}]
